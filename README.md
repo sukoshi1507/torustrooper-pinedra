@@ -24,12 +24,17 @@ A charge shot goes through enemies, wipes out bullets, raises the multiplier and
 
 The scores (`tt.prf`) and the last game's replay are kept in `games/pinedra/torustrooper`, on the drive Pinedra Collection uses for its games.
 
+## Tested
+
+On one MiSTer at 640 x 480, an automatic game of about 14 seconds ran at 62 frames a second, and at 42 to 50 in its busiest moments; the game keeps its pace when it skips pictures. The pad, the pause, the saved scores and the replay were checked with the PC build. Physical controls, sound and later levels still need a playtest.
+
 ## What the patch changes
 - The D-pad works, Start pauses, Select leaves a paused or finished game.
 - Scores are saved at each game over, first thing on leaving, and never half written.
 - The last replay is also kept when the game-over screen is left to time out.
 - Barrages and music are taken in the order of their names, not the disk's.
-- The tunnel's sines are worked out once per ring instead of once per point: same picture, much less work.
+- Less work for the same picture: the tunnel's sines are worked out once per ring instead of once per point, and the tunnel, sparks, ships and shots are drawn in a few large pieces instead of thousands of small ones.
+- A damaged score file gives the starting values instead of being used.
 - A shorter sound buffer.
 
 `bulletml_d.cpp` is new: the C functions through which the game, in D, uses the C++ library libBulletML.
