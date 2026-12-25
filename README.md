@@ -4,7 +4,23 @@
 
 ![Two moments of the game](screenshot.png)
 
-*Pictures from the same code built for the PC.*
+*Pictures from the same code built for the PC. [En français plus bas.](#en-français)*
+
+It is not part of Pinedra Collection and not made by ABA Games: please report problems with it [here](https://github.com/sukoshi1507/torustrooper-pinedra/issues).
+
+## Installing
+
+You need a MiSTer with Pinedra Collection installed and set up (`pinedra_setup` run once).
+
+**With update_all** (keeps it up to date):
+
+1. Download [`downloader_torustrooper_pinedra.ini`](https://github.com/sukoshi1507/torustrooper-pinedra/releases/latest/download/downloader_torustrooper_pinedra.ini) into the SD card's top folder, next to `downloader.ini`.
+2. Run `update_all`.
+3. In MiSTer's menu: **Pinedra Collection**, then **Torus Trooper**.
+
+**By hand:** unpack the zip of the [latest release](https://github.com/sukoshi1507/torustrooper-pinedra/releases/latest) into the SD card's top folder.
+
+Pinedra Collection's own page of games does not show Torus Trooper: start it from MiSTer's menu.
 
 ## Playing
 
@@ -26,15 +42,15 @@ The scores (`tt.prf`) and the last game's replay are kept in `games/pinedra/toru
 
 ## Tested
 
-On one MiSTer at 640 x 480, an automatic game of about 14 seconds ran at 62 frames a second, and at 42 to 50 in its busiest moments; the game keeps its pace when it skips pictures. The pad, the pause, the saved scores and the replay were checked with the PC build. Physical controls, sound and later levels still need a playtest.
+On one MiSTer at 640 x 480, with the processor at 1000 MHz, 14 seconds of a recorded game played back at 56 to 62 frames a second, and at 44 to 48 in the busiest part; the game keeps its pace when it skips pictures. The pad, the pause, the saved scores, the replay and damaged files were checked with the PC build. Physical controls, sound and later levels still need a playtest.
 
 ## What the patch changes
 - The D-pad works, Start pauses, Select leaves a paused or finished game.
 - Scores are saved at each game over, first thing on leaving, and never half written.
-- The last replay is also kept when the game-over screen is left to time out.
+- The last replay is kept whichever way the game-over screen is left.
 - Barrages and music are taken in the order of their names, not the disk's.
 - Less work for the same picture: the tunnel's sines are worked out once per ring instead of once per point, and the tunnel, sparks, ships and shots are drawn in a few large pieces instead of thousands of small ones.
-- A damaged score file gives the starting values instead of being used.
+- A damaged score file gives the starting values, and a damaged replay is left out.
 - A shorter sound buffer.
 
 `bulletml_d.cpp` is new: the C functions through which the game, in D, uses the C++ library libBulletML.
@@ -44,3 +60,15 @@ Pinedra Collection's own `build.sh WORKDIR` first (runtime and the `pinedra-arm`
 
 ## Credits
 Torus Trooper is by Kenta Cho, the version for D 2 and SDL2 by M-HT, libBulletML by shinichiro.h. Pinedra GPU and Pinedra Collection are by catallo and their contributors. See `LICENSE-Torus-Trooper.txt` and `LICENSES-libraries.txt`. The port was made by sukoshi1507.
+
+## En français
+
+Portage non officiel de Torus Trooper sur MiSTer. Il faut Pinedra Collection déjà installé. Le jeu est gratuit et fourni.
+
+1. Mets [`downloader_torustrooper_pinedra.ini`](https://github.com/sukoshi1507/torustrooper-pinedra/releases/latest/download/downloader_torustrooper_pinedra.ini) à la racine de la carte SD, à côté de `downloader.ini`.
+2. Lance `update_all`.
+3. Dans le menu du MiSTer : **Pinedra Collection**, puis **Torus Trooper**.
+
+Sans `update_all`, décompresse le zip de la dernière version à la racine de la carte SD.
+
+Haut accélère, A ou Y tire, B ou X charge un tir puissant, Start met en pause, Select pendant la pause revient au titre.

@@ -26,9 +26,18 @@ index 0a6d9f4..e91a736 100644
    }
  
 diff --git i/sources/src/abagames/tt/gamemanager.d w/sources/src/abagames/tt/gamemanager.d
-index 8351f24..c919031 100644
+index 8351f24..5de28e8 100644
 --- i/sources/src/abagames/tt/gamemanager.d
 +++ w/sources/src/abagames/tt/gamemanager.d
+@@ -179,7 +179,7 @@ public class GameManager: abagames.util.sdl.gamemanager.GameManager {
+       if (!escPressed) {
+         escPressed = true;
+         if (state == inGameState) {
+-          startTitle();
++          startTitle(ship.isGameOver);
+         } else {
+           mainLoop.breakLoop();
+         }
 @@ -363,7 +363,12 @@ public class InGameState: GameState {
    }
  
@@ -147,19 +156,20 @@ index 48c437b..a6626b3 100644
 +  }
  }
 diff --git i/sources/src/abagames/tt/prefmanager.d w/sources/src/abagames/tt/prefmanager.d
-index 5f2d0f2..5e0b266 100644
+index 5f2d0f2..b7e348f 100644
 --- i/sources/src/abagames/tt/prefmanager.d
 +++ w/sources/src/abagames/tt/prefmanager.d
-@@ -6,6 +6,8 @@
+@@ -6,6 +6,9 @@
  module abagames.tt.prefmanager;
  
  private import std.stdio;
++private import abagames.util.readfull;
 +private import std.file: rename;
 +private import std.process: environment;
  private import abagames.util.prefmanager;
  private import abagames.tt.ship;
  
-@@ -18,6 +20,12 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
+@@ -18,6 +21,12 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
    static string PREF_FILE = "tt.prf";
    PrefData _prefData;
  
@@ -172,13 +182,14 @@ index 5f2d0f2..5e0b266 100644
    public this() {
      _prefData = new PrefData;
    }
-@@ -26,11 +34,13 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
+@@ -26,11 +35,13 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
      scope File fd;
      try {
        int[1] read_data;
 -      fd.open(PREF_FILE);
+-      fd.rawRead(read_data);
 +      fd.open(dataFile(PREF_FILE));
-       fd.rawRead(read_data);
++      fd.readFull(read_data);
        if (read_data[0] != VERSION_NUM)
          throw new Exception("Wrong version num");
        _prefData.load(fd);
@@ -187,7 +198,7 @@ index 5f2d0f2..5e0b266 100644
      } catch (Exception e) {
        _prefData.init();
      } finally {
-@@ -39,14 +49,17 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
+@@ -39,14 +50,17 @@ public class PrefManager: abagames.util.prefmanager.PrefManager {
    }
  
    public void save() {
@@ -208,7 +219,7 @@ index 5f2d0f2..5e0b266 100644
      }
    }
  
-@@ -73,6 +86,16 @@ public class PrefData {
+@@ -73,11 +87,21 @@ public class PrefData {
      _selectedLevel = 1;
    }
  
@@ -225,20 +236,37 @@ index 5f2d0f2..5e0b266 100644
    public void load(File fd) {
      foreach (GradeData gd; gradeData)
        gd.load(fd);
+     int[2] read_data;
+-    fd.rawRead(read_data);
++    fd.readFull(read_data);
+     _selectedGrade = read_data[0];
+     _selectedLevel = read_data[1];
+   }
+@@ -138,7 +162,7 @@ public class GradeData {
+ 
+   public void load(File fd) {
+     int[4] read_data;
+-    fd.rawRead(read_data);
++    fd.readFull(read_data);
+     reachedLevel = read_data[0];
+     hiScore = read_data[1];
+     startLevel = read_data[2];
 diff --git i/sources/src/abagames/tt/replay.d w/sources/src/abagames/tt/replay.d
-index a57313b..15ddda5 100644
+index a57313b..9870581 100644
 --- i/sources/src/abagames/tt/replay.d
 +++ w/sources/src/abagames/tt/replay.d
-@@ -6,6 +6,8 @@
+@@ -6,6 +6,10 @@
  module abagames.tt.replay;
  
  private import std.stdio;
++private import abagames.util.readfull;
 +private import std.file: rename;
 +private import abagames.tt.prefmanager;
++private import abagames.tt.ship;
  private import abagames.util.sdl.recordablepad;
  
  /**
-@@ -23,7 +25,8 @@ public class ReplayData {
+@@ -23,7 +27,8 @@ public class ReplayData {
  
    public void save(string fileName) {
      scope File fd;
@@ -248,7 +276,7 @@ index a57313b..15ddda5 100644
      int[1] write_data = [VERSION_NUM];
      float[1] write_data2 = [level];
      int[1] write_data3 = [grade];
-@@ -34,11 +37,12 @@ public class ReplayData {
+@@ -34,24 +39,27 @@ public class ReplayData {
      fd.rawWrite(write_data4);
      padRecord.save(fd);
      fd.close();
@@ -260,8 +288,27 @@ index a57313b..15ddda5 100644
 -    fd.open(dir ~ "/" ~ fileName);
 +    fd.open(PrefManager.dataFile(dir ~ "/" ~ fileName));
      int[1] read_data;
-     fd.rawRead(read_data);
+-    fd.rawRead(read_data);
++    fd.readFull(read_data);
      if (read_data[0] != VERSION_NUM)
+       throw new Exception("Wrong version num");
+     float[1] read_data2;
+     int[1] read_data3;
+     long[1] read_data4;
+-    fd.rawRead(read_data2);
+-    fd.rawRead(read_data3);
+-    fd.rawRead(read_data4);
++    fd.readFull(read_data2);
++    fd.readFull(read_data3);
++    fd.readFull(read_data4);
+     level = read_data2[0];
+     grade = read_data3[0];
+     seed = read_data4[0];
++    if (!(level >= 1 && level < 10000) || grade < 0 || grade >= Ship.GRADE_NUM)
++      throw new Exception("Wrong data");
+     padRecord = new PadRecord;
+     padRecord.load(fd);
+     fd.close();
 diff --git i/sources/src/abagames/tt/shape.d w/sources/src/abagames/tt/shape.d
 index 00e8832..6f3897b 100644
 --- i/sources/src/abagames/tt/shape.d
@@ -702,6 +749,23 @@ index c7484b0..3650aff 100644
      }
    }
  
+diff --git i/sources/src/abagames/util/readfull.d w/sources/src/abagames/util/readfull.d
+new file mode 100644
+index 0000000..7b8085d
+--- /dev/null
++++ w/sources/src/abagames/util/readfull.d
+@@ -0,0 +1,11 @@
++/*
++ * Reading that fails when the file ends too early, for the MiSTer port.
++ */
++module abagames.util.readfull;
++
++private import std.stdio;
++
++public void readFull(T)(File fd, T[] buf) {
++  if (fd.rawRead(buf).length != buf.length)
++    throw new Exception("The file is cut short");
++}
 diff --git i/sources/src/abagames/util/sdl/mainloop.d w/sources/src/abagames/util/sdl/mainloop.d
 index 78dac79..4e18ecf 100644
 --- i/sources/src/abagames/util/sdl/mainloop.d
@@ -781,6 +845,34 @@ index 766dc7f..553c049 100644
      }
      if (btnz) {
        if (!buttonReversed)
+diff --git i/sources/src/abagames/util/sdl/recordablepad.d w/sources/src/abagames/util/sdl/recordablepad.d
+index 18e6567..e9693bf 100644
+--- i/sources/src/abagames/util/sdl/recordablepad.d
++++ w/sources/src/abagames/util/sdl/recordablepad.d
+@@ -6,6 +6,7 @@
+ module abagames.util.sdl.recordablepad;
+ 
+ private import std.stdio;
++private import abagames.util.readfull;
+ private import abagames.util.iterator;
+ private import abagames.util.sdl.pad;
+ 
+@@ -103,9 +104,13 @@ public class PadRecord {
+     clear();
+     int[1] read_data;
+     int[2] read_data2;
+-    fd.rawRead(read_data);
++    fd.readFull(read_data);
++    if (read_data[0] <= 0 || read_data[0] != (fd.size - fd.tell) / 8)
++      throw new Exception("Wrong number of records");
+     for (int i = 0; i < read_data[0]; i++) {
+-      fd.rawRead(read_data2);
++      fd.readFull(read_data2);
++      if (read_data2[0] <= 0)
++        throw new Exception("Wrong record");
+       Record r;
+       r.series = read_data2[0];
+       r.data = read_data2[1];
 diff --git i/sources/src/abagames/util/sdl/shaperecorder.d w/sources/src/abagames/util/sdl/shaperecorder.d
 new file mode 100644
 index 0000000..e6931c6
