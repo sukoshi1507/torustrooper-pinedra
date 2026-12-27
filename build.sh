@@ -7,6 +7,7 @@
 # torustrooper-pinedra.patch (see README.md). libBulletML: the sources in github.com/ledyba/noiz2sa at 15a7392,
 # which the game calls through bulletml_d.cpp.
 # Out: WORKDIR/torustrooper-card/, the files as they go onto the MiSTer's card.
+# With COLLECTION=1: WORKDIR/torustrooper-mister/, the program alone for Pinedra Collection.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 W=$(cd "${1:?WORKDIR}" && pwd)
@@ -38,6 +39,14 @@ arm-linux-gnueabihf-gdc-10 $ARCH -o $O/torustrooper $O/*.o -Wl,--gc-sections -st
     -L/w/runtime/lib -Wl,-rpath-link,/w/runtime/lib -lGLU -lGL -lSDL2_mixer -lSDL2 "$(arm-linux-gnueabihf-g++ -print-file-name=libstdc++.a)"
 arm-linux-gnueabihf-strip $O/torustrooper
 '
+# Collection installs the player's assets separately and generates the menu entry.
+if [[ ${COLLECTION:-0} == 1 ]]; then
+    G="$W/torustrooper-mister"
+    mkdir "$G"
+    cp "$W/torustrooper-obj/torustrooper" "$HERE/run.sh" "$HERE/VERSION" "$HERE/LICENSE-Torus-Trooper.txt" "$HERE/LICENSES-libraries.txt" "$G/"
+    chmod +x "$G/run.sh" "$G/torustrooper"
+    exit 0
+fi
 C=$W/torustrooper-card G=$W/torustrooper-card/pinedra/torustrooper
 rm -rf "$C"
 mkdir -p "$G/data" "$C/pinedra/cores.d" "$C/_Pinedra Collection"
