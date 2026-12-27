@@ -50,4 +50,4 @@ print(len(files), 'files,', len(folders), 'folders')
 PY
 git -C "$B" add -A
 git -C "$B" commit -q -m "Torus Trooper $V: update_all's database"
-ls -l "$Z" "$B"; git -C "$B" log --oneline | head -3
+ls -l "$Z" "$B"; git -C "$B" log -3 --oneline
