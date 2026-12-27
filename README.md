@@ -44,7 +44,7 @@ The scores (`tt.prf`) and the last game's replay are kept in `games/pinedra/toru
 
 ## Tested
 
-On one MiSTer at 640 x 480, with the processor at 1000 MHz, 14 seconds of a recorded game played back at 56 to 62 frames a second, and at 44 to 48 in the busiest part; the game keeps its pace when it skips pictures. The pad, the pause, the saved scores, the replay and damaged files were checked with the PC build. Physical controls, sound and later levels still need a playtest.
+On one MiSTer at 640 x 480, with the processor at 1000 MHz, 14 seconds of a recorded game played back at 56 to 62 frames a second, and at 44 to 48 in the busiest part; the game keeps its pace when it skips pictures. The pad, the pause, the saved scores, the replay and damaged files were checked with the PC build. It was then played on the same MiSTer with a gamepad: controls, sound, smoothness and saved scores were fine.
 
 ## What the patch changes
 - The D-pad works, Start pauses, Select leaves a paused or finished game.
