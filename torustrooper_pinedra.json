@@ -4,252 +4,252 @@
   "_Pinedra Collection/Torus Trooper.mgl": {
    "hash": "fdd0534805ec9324562c439ec3d5f4a4",
    "size": 132,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/_Pinedra%20Collection/Torus%20Trooper.mgl"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/_Pinedra%20Collection/Torus%20Trooper.mgl"
   },
   "pinedra/cores.d/torustrooper.txt": {
    "hash": "47e6698f22c3e20464d02c9cbb8048c8",
    "size": 54,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/cores.d/torustrooper.txt"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/cores.d/torustrooper.txt"
   },
   "pinedra/torustrooper/LICENSE-Torus-Trooper.txt": {
    "hash": "f5af1be0e7acf1602f50e89622cb7b2a",
    "size": 1268,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/LICENSE-Torus-Trooper.txt"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/LICENSE-Torus-Trooper.txt"
   },
   "pinedra/torustrooper/LICENSES-libraries.txt": {
    "hash": "dce761d48894b73f0c8a808c10601708",
    "size": 7760,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/LICENSES-libraries.txt"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/LICENSES-libraries.txt"
   },
   "pinedra/torustrooper/VERSION": {
-   "hash": "1347633cdf7cdcb2168d61093630d5ae",
+   "hash": "776f5cac6cd7a8946085001e4f5661cf",
    "size": 6,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/VERSION"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/VERSION"
   },
   "pinedra/torustrooper/data/barrage/basic/straight.xml": {
    "hash": "5327feebbef9071ea50af3335c3164a7",
    "size": 320,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/basic/straight.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/basic/straight.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/35way.xml": {
    "hash": "eef431f58b28f1b74f31b40732919374",
    "size": 938,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/35way.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/35way.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/alt_nway.xml": {
    "hash": "ad599b99a2a3c6d5f6d5d6a3361433fb",
    "size": 733,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/alt_nway.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/alt_nway.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/alt_sideshot.xml": {
    "hash": "4293cfd17597c62b45818ec2cfe87840",
    "size": 733,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/alt_sideshot.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/alt_sideshot.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/backword_spread.xml": {
    "hash": "040510b40042c198596b02c45f42b073",
    "size": 679,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/backword_spread.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/backword_spread.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/clow_rocket.xml": {
    "hash": "e83e5b15ed6215effa380a1819844e32",
    "size": 945,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/clow_rocket.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/clow_rocket.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/diamondnway.xml": {
    "hash": "c924fb92a167b9b5d7f51f4b88f27e1a",
    "size": 743,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/diamondnway.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/diamondnway.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/fast_aim.xml": {
    "hash": "a794eadd119cc90be186cdcb2aee4a8a",
    "size": 303,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/fast_aim.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/fast_aim.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/forward_1way.xml": {
    "hash": "69999cd6f9cebcd0b48280be86b7e778",
    "size": 686,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/forward_1way.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/forward_1way.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/grow.xml": {
    "hash": "a33850380118624ff58b1c1241927803",
    "size": 672,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/grow.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/grow.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/grow3way.xml": {
    "hash": "65fa09b1d517e55967edcdad4665431f",
    "size": 934,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/grow3way.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/grow3way.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/nway.xml": {
    "hash": "7ce357e23d5f128b1a0a0f796eaef7a5",
    "size": 702,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/nway.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/nway.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/random_fire.xml": {
    "hash": "9e36ae7a3b10ea2c18d88d3e5e9bd09e",
    "size": 378,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/random_fire.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/random_fire.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/spread2blt.xml": {
    "hash": "b3b6c27f4a46db4ceca743941e653fb7",
    "size": 854,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/spread2blt.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/spread2blt.xml"
   },
   "pinedra/torustrooper/data/barrage/middle/squirt.xml": {
    "hash": "a9768bfa2ffc7056563703b938ece407",
    "size": 908,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/middle/squirt.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/middle/squirt.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/0to1.xml": {
    "hash": "7e3d2a955f232f9778cba1b99405bb22",
    "size": 506,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/0to1.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/0to1.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/accel.xml": {
    "hash": "92913c94c017e226697ce53a9624fcdb",
    "size": 587,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/accel.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/accel.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/accelshot.xml": {
    "hash": "21c57fccbe82f9cb0f93bfa706b231d9",
    "size": 744,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/accelshot.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/accelshot.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/bar.xml": {
    "hash": "8aa9af3a9aa85fc7e0812cee076ef19f",
    "size": 558,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/bar.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/bar.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/divide.xml": {
    "hash": "c26ede7c35a23b291e64606aff5a0f4a",
    "size": 493,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/divide.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/divide.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/fast.xml": {
    "hash": "39ba649ab10bb274661506c8beb78deb",
    "size": 464,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/fast.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/fast.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/fire_slowshot.xml": {
    "hash": "6ba154c64da98d83d04153004c77fb2b",
    "size": 390,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/fire_slowshot.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/fire_slowshot.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/slide.xml": {
    "hash": "4b0a1ab29d9338e973114d0e761dc03f",
    "size": 503,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/slide.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/slide.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/slowdown.xml": {
    "hash": "a2190a2826b08791ffe23448b22af848",
    "size": 598,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/slowdown.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/slowdown.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/speed_rnd.xml": {
    "hash": "f68403f4eb92a14c5c4d1fa9ca7fb14f",
    "size": 455,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/speed_rnd.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/speed_rnd.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/twin.xml": {
    "hash": "b2a9c149c898b563dc86960a1af6e33e",
    "size": 1072,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/twin.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/twin.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/wedge_half.xml": {
    "hash": "2c1b92d0ad697b5721a4b0fc24e148df",
    "size": 1148,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/wedge_half.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/wedge_half.xml"
   },
   "pinedra/torustrooper/data/barrage/morph/wide.xml": {
    "hash": "7b343462e74a5ac9e440271f4444e001",
    "size": 485,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/barrage/morph/wide.xml"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/barrage/morph/wide.xml"
   },
   "pinedra/torustrooper/data/images/title.bmp": {
    "hash": "6f1fe11cd23deedc640cfd619af02666",
    "size": 24632,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/images/title.bmp"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/images/title.bmp"
   },
   "pinedra/torustrooper/data/sounds/chunks/boss_dest.wav": {
    "hash": "30896d3979d389145204de8a5910bd17",
    "size": 183418,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/boss_dest.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/boss_dest.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/charge.wav": {
    "hash": "46d636060c32207e174b2fb4d9c5fcd2",
    "size": 111482,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/charge.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/charge.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/charge_shot.wav": {
    "hash": "09dda8aaf0e8569973e70f4d9eae9542",
    "size": 87712,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/charge_shot.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/charge_shot.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/extend.wav": {
    "hash": "76a878f7408aa954211193b43f54bef1",
    "size": 96378,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/extend.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/extend.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/hit.wav": {
    "hash": "12bc0580f9828ab19d6747aaa3895af5",
    "size": 12128,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/hit.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/hit.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/middle_dest.wav": {
    "hash": "d58aa3b95f23d894d2ba709a926987e0",
    "size": 61296,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/middle_dest.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/middle_dest.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/myship_dest.wav": {
    "hash": "32c12ae488f44c11fda39d68db4ca287",
    "size": 102010,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/myship_dest.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/myship_dest.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/shot.wav": {
    "hash": "476c1e9b7d5ad37354129a732f53622f",
    "size": 41464,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/shot.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/shot.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/small_dest.wav": {
    "hash": "b7514df67d004c830b13676a5f45e4be",
    "size": 16504,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/small_dest.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/small_dest.wav"
   },
   "pinedra/torustrooper/data/sounds/chunks/timeup_beep.wav": {
    "hash": "c2f0df82e972304cbe8d00fef66e554d",
    "size": 14778,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/chunks/timeup_beep.wav"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/chunks/timeup_beep.wav"
   },
   "pinedra/torustrooper/data/sounds/musics/tt1.ogg": {
    "hash": "edf0193f1774186fff69effb6a606481",
    "size": 1206854,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/musics/tt1.ogg"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/musics/tt1.ogg"
   },
   "pinedra/torustrooper/data/sounds/musics/tt2.ogg": {
    "hash": "04bf24934a9895e49a299ecda36500a0",
    "size": 1157458,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/musics/tt2.ogg"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/musics/tt2.ogg"
   },
   "pinedra/torustrooper/data/sounds/musics/tt3.ogg": {
    "hash": "c508c6eec9f53a98d54538e511f77a63",
    "size": 1176756,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/musics/tt3.ogg"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/musics/tt3.ogg"
   },
   "pinedra/torustrooper/data/sounds/musics/tt4.ogg": {
    "hash": "65747f411392833d5ce3d282769ed08e",
    "size": 1415821,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/data/sounds/musics/tt4.ogg"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/data/sounds/musics/tt4.ogg"
   },
   "pinedra/torustrooper/run.sh": {
-   "hash": "e4fbbe230e245117783d7a36caf010b8",
-   "size": 854,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/run.sh"
+   "hash": "1fc114c71abd845709e50393ded3f00f",
+   "size": 1178,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/run.sh"
   },
   "pinedra/torustrooper/torustrooper": {
    "hash": "51b89e6d1bdb4874fb1911a898da2b22",
    "size": 1771984,
-   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/34fa4a19ef2513fa3e5a4e9ac8c2b4155c1723e0/files/pinedra/torustrooper/torustrooper"
+   "url": "https://raw.githubusercontent.com/sukoshi1507/torustrooper-pinedra/aa7dc383933d7e702f4b0b073f0b97d81d1dd595/files/pinedra/torustrooper/torustrooper"
   }
  },
  "folders": {
@@ -267,6 +267,6 @@
   "pinedra/torustrooper/data/sounds/chunks": {},
   "pinedra/torustrooper/data/sounds/musics": {}
  },
- "timestamp": 1798242979,
+ "timestamp": 1798374754,
  "v": 1
 }
